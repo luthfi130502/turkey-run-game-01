@@ -1,0 +1,96 @@
+/* Turkey Escape — page chrome around the canvas. Autumn palette to match
+   the farmyard, the barn and the kitchen inside the game. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #2e1a0c;
+  color: #ffe9b0;
+}
+
+.shell {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  margin: 4px 0 14px;
+  color: #ffb347;
+  font-size: 16px;
+}
+
+.stage-wrap {
+  background: #1c1208;
+  border: 3px solid #7a4a21;
+  border-radius: 14px;
+  padding: 10px;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #f7c873;
+  touch-action: none;
+}
+
+.status {
+  margin: 10px 4px 0;
+  font-size: 15px;
+  color: #ffe9b0;
+  min-height: 22px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 6px;
+}
+
+.btn {
+  font: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 2px solid #7a4a21;
+  background: #f2e3c2;
+  color: #2e1a0c;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #8fd14f;
+  border-color: #4c7a1e;
+}
+
+.btn:active { transform: translateY(1px); }
+
+.howto {
+  margin-top: 18px;
+  background: rgba(255, 233, 176, 0.08);
+  border: 1px solid rgba(255, 233, 176, 0.25);
+  border-radius: 12px;
+  padding: 4px 18px 14px;
+}
+
+.howto h2 { margin: 12px 0 6px; font-size: 20px; }
+.howto p, .howto li { font-size: 15px; line-height: 1.5; }
+.howto a { color: #ffb347; }
+.credit { font-size: 13px; opacity: 0.85; }
+
+@media (max-width: 560px) {
+  .topbar h1 { font-size: 26px; }
+  .btn { flex: 1 1 40%; padding: 12px 10px; }
+  .btn.primary { flex-basis: 100%; }
+}
